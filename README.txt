@@ -1,0 +1,1 @@
+usage: in command prompt while in LibraryLogin folder -> "dotnet run"
